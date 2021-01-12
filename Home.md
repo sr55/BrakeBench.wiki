@@ -13,6 +13,3 @@
   * On macOS ./BrakeBench
   TaskId related to the task id configured in your config file.
 
-
-## Example Run:
-
